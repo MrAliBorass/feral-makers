@@ -5,3 +5,4 @@
 - 2025-07-30: add opensea metadata fields
 - 2025-08-02: add CI workflow
 - 2025-08-02: add whitelist merkle verification
+- 2025-08-02: add tests for the allowlist
