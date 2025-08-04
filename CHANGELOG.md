@@ -6,3 +6,4 @@
 - 2025-08-02: add CI workflow
 - 2025-08-02: add whitelist merkle verification
 - 2025-08-02: add tests for the allowlist
+- 2025-08-04: update license headers
