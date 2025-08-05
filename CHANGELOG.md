@@ -9,3 +9,4 @@
 - 2025-08-04: update license headers
 - 2025-08-04: document deployment steps
 - 2025-08-05: add initial project scaffold
+- 2025-08-05: bump dependency versions
