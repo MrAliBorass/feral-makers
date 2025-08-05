@@ -8,3 +8,4 @@
 - 2025-08-02: add tests for the allowlist
 - 2025-08-04: update license headers
 - 2025-08-04: document deployment steps
+- 2025-08-05: add initial project scaffold
