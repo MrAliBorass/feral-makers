@@ -11,3 +11,4 @@
 - 2025-08-05: add initial project scaffold
 - 2025-08-05: bump dependency versions
 - 2025-08-10: add tests for the allowlist
+- 2025-08-11: add events for tracking
